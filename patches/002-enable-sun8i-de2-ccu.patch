@@ -1,0 +1,11 @@
+# patches/002-enable-sun8i-de2-ccu.patch
+#
+# Enables the Allwinner H3 Display Engine 2 Clock Control Unit
+# Required for HDMI output on Orange Pi PC
+# CONFIG_SUN8I_DE2_CCU was not set in the default Alpine armhf kernel config
+#
+--- a/arch/arm/configs/sunxi_defconfig
++++ b/arch/arm/configs/sunxi_defconfig
+@@ -1 +1,2 @@
+-# CONFIG_SUN8I_DE2_CCU is not set
++CONFIG_SUN8I_DE2_CCU=y

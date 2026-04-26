@@ -1,0 +1,11 @@
+# patches/001-enable-sun8i-thermal.patch
+#
+# Enables the Allwinner H3 (sun8i) thermal sensor driver
+# Required for Orange Pi PC CPU temperature monitoring
+# CONFIG_SUN8I_THERMAL was not set in the default Alpine armhf kernel config
+#
+--- a/arch/arm/configs/sunxi_defconfig
++++ b/arch/arm/configs/sunxi_defconfig
+@@ -1 +1,2 @@
+-# CONFIG_SUN8I_THERMAL is not set
++CONFIG_SUN8I_THERMAL=y
