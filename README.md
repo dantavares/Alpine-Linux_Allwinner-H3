@@ -1,5 +1,7 @@
 # Custom Kernel Build — Alpine Linux on Orange Pi PC
 
+## **This repository is outdated and will no longer be updated. I recommend taking a look at: [https://github.com/dantavares/Alpine-Armbian](https://github.com/dantavares/Alpine-Armbian)**
+
 ## Overview
 
 This project compiles a custom `6.18.16` kernel for the Orange Pi PC (Allwinner H3 SoC) running Alpine Linux `armhf`, enabling features absent in the default kernel:
